@@ -1,0 +1,392 @@
+[
+  {
+    "source": "lipo_battery",
+    "target": "tp4056_charger",
+    "type": "power",
+    "voltage": "3.7V - 4.2V max Charge"
+  },
+  {
+    "source": "tp4056_charger",
+    "target": "mt3608_boost",
+    "type": "power",
+    "label": "BAT_OUT",
+    "voltage": "3.7V - 4.2V"
+  },
+  {
+    "source": "mt3608_boost",
+    "target": "hc_sr04_front",
+    "type": "power",
+    "label": "5V_RAIL",
+    "voltage": "5V"
+  },
+  {
+    "source": "mt3608_boost",
+    "target": "hc_sr04_left",
+    "type": "power",
+    "label": "5V_RAIL",
+    "voltage": "5V"
+  },
+  {
+    "source": "mt3608_boost",
+    "target": "hc_sr04_right",
+    "type": "power",
+    "label": "5V_RAIL",
+    "voltage": "5V"
+  },
+  {
+    "source": "hc_sr04_front",
+    "target": "r1_vd_front",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "ECHO"
+  },
+  {
+    "source": "r1_vd_front",
+    "target": "r2_vd_front",
+    "type": "data",
+    "protocol": "GPIO"
+  },
+  {
+    "source": "hc_sr04_left",
+    "target": "r1_vd_left",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "ECHO"
+  },
+  {
+    "source": "r1_vd_left",
+    "target": "r2_vd_left",
+    "type": "data",
+    "protocol": "GPIO"
+  },
+  {
+    "source": "hc_sr04_right",
+    "target": "r1_vd_right",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "ECHO"
+  },
+  {
+    "source": "r1_vd_right",
+    "target": "r2_vd_right",
+    "type": "data",
+    "protocol": "GPIO"
+  },
+  {
+    "source": "drv2605l_front",
+    "target": "motor_front",
+    "type": "power",
+    "label": "Motor Drive",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "drv2605l_left",
+    "target": "motor_left",
+    "type": "power",
+    "label": "Motor Drive",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "drv2605l_right",
+    "target": "motor_right",
+    "type": "power",
+    "label": "Motor Drive",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "vl53l1x_lidar",
+    "target": "cap_decouple_lidar",
+    "type": "power",
+    "label": "Decoupling",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "mpu6050_imu",
+    "target": "cap_decouple_imu",
+    "type": "power",
+    "label": "Decoupling",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "drv2605l_front",
+    "target": "cap_decouple_haptic1",
+    "type": "power",
+    "label": "Decoupling",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "drv2605l_left",
+    "target": "cap_decouple_haptic2",
+    "type": "power",
+    "label": "Decoupling",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "drv2605l_right",
+    "target": "cap_decouple_haptic3",
+    "type": "power",
+    "label": "Decoupling",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "mt3608_boost",
+    "target": "seeed_xiao_esp32s3",
+    "type": "power",
+    "voltage": "5V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "vl53l1x_lidar",
+    "type": "power",
+    "sourcePin": "3V3",
+    "targetPin": "VIN",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "mpu6050_imu",
+    "type": "power",
+    "sourcePin": "3V3",
+    "targetPin": "VCC",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_front",
+    "type": "power",
+    "sourcePin": "3V3",
+    "targetPin": "VIN",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_left",
+    "type": "power",
+    "sourcePin": "3V3",
+    "targetPin": "VIN",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_right",
+    "type": "power",
+    "sourcePin": "3V3",
+    "targetPin": "VIN",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "hc_sr04_front",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "D0",
+    "targetPin": "TRIG"
+  },
+  {
+    "source": "r1_vd_front",
+    "target": "seeed_xiao_esp32s3",
+    "type": "data",
+    "protocol": "GPIO",
+    "targetPin": "D1"
+  },
+  {
+    "source": "r2_vd_front",
+    "target": "seeed_xiao_esp32s3",
+    "type": "power",
+    "targetPin": "GND",
+    "voltage": "0V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "hc_sr04_left",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "D2",
+    "targetPin": "TRIG"
+  },
+  {
+    "source": "r1_vd_left",
+    "target": "seeed_xiao_esp32s3",
+    "type": "data",
+    "protocol": "GPIO",
+    "targetPin": "D3"
+  },
+  {
+    "source": "r2_vd_left",
+    "target": "seeed_xiao_esp32s3",
+    "type": "power",
+    "targetPin": "GND",
+    "voltage": "0V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "hc_sr04_right",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "D6",
+    "targetPin": "TRIG"
+  },
+  {
+    "source": "r1_vd_right",
+    "target": "seeed_xiao_esp32s3",
+    "type": "data",
+    "protocol": "GPIO",
+    "targetPin": "D7"
+  },
+  {
+    "source": "r2_vd_right",
+    "target": "seeed_xiao_esp32s3",
+    "type": "power",
+    "targetPin": "GND",
+    "voltage": "0V"
+  },
+  {
+    "source": "mpu6050_imu",
+    "target": "seeed_xiao_esp32s3",
+    "type": "power",
+    "sourcePin": "GND",
+    "targetPin": "GND",
+    "voltage": "0V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "vl53l1x_lidar",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D4",
+    "targetPin": "SDA"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "vl53l1x_lidar",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D5",
+    "targetPin": "SCL"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "mpu6050_imu",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D4",
+    "targetPin": "SDA"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "mpu6050_imu",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D5",
+    "targetPin": "SCL"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_front",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D4",
+    "targetPin": "SDA"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_front",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D5",
+    "targetPin": "SCL"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_left",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D4",
+    "targetPin": "SDA"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_left",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D5",
+    "targetPin": "SCL"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_right",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D4",
+    "targetPin": "SDA"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_right",
+    "type": "data",
+    "protocol": "I2C",
+    "sourcePin": "D5",
+    "targetPin": "SCL"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_front",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "D8",
+    "targetPin": "EN"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_left",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "D9",
+    "targetPin": "EN"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "drv2605l_right",
+    "type": "data",
+    "protocol": "GPIO",
+    "sourcePin": "D10",
+    "targetPin": "EN"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "r_pullup_sda",
+    "type": "data",
+    "sourcePin": "D4",
+    "targetPin": "1"
+  },
+  {
+    "source": "r_pullup_sda",
+    "target": "seeed_xiao_esp32s3",
+    "type": "power",
+    "sourcePin": "2",
+    "targetPin": "3V3",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "r_pullup_scl",
+    "type": "data",
+    "sourcePin": "D5",
+    "targetPin": "1"
+  },
+  {
+    "source": "r_pullup_scl",
+    "target": "seeed_xiao_esp32s3",
+    "type": "power",
+    "sourcePin": "2",
+    "targetPin": "3V3",
+    "voltage": "3.3V"
+  },
+  {
+    "source": "seeed_xiao_esp32s3",
+    "target": "cap_decouple_mcu",
+    "type": "power",
+    "sourcePin": "3V3",
+    "voltage": "3.3V"
+  }
+]

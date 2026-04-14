@@ -1,0 +1,2104 @@
+{
+  "projectName": "SafeStep Smart Cane",
+  "nodes": [
+    {
+      "id": "hc_sr04_front",
+      "name": "Front Ultrasonic Sensor",
+      "productName": "HC-SR04",
+      "type": "sensor",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 3,
+      "purchaseUrl": "https://www.amazon.com/s?k=HC-SR04",
+      "description": "Detects obstacles in front of the cane.",
+      "dimensions": "45x20x15mm",
+      "pins": [
+        "VCC",
+        "GND",
+        "TRIG",
+        "ECHO"
+      ],
+      "partId": "22cce757-5afb-4dc1-903b-3803c3014435",
+      "imageUrl": "https://imgs.search.brave.com/dZP-1Dl0YylIVN9Ww4Nr-EIEXR5LCxOGIlkoe6foBX4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYWtl/cnNob3AuaWUvaW1h/Z2UvY2FjaGUvY2F0/YWxvZy9wLzAwMDQ4/LzAwMC01NTB4NTUw/LnBuZy53ZWJw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,Trig,Echo"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=HC-SR04&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 45,
+        "height": 15,
+        "depth": 20
+      },
+      "position3d": {
+        "x": 0,
+        "y": 17.5,
+        "z": 45
+      }
+    },
+    {
+      "id": "hc_sr04_left",
+      "name": "Left Ultrasonic Sensor",
+      "productName": "HC-SR04",
+      "type": "sensor",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 3,
+      "purchaseUrl": "https://www.amazon.com/s?k=HC-SR04",
+      "description": "Detects obstacles to the left of the cane.",
+      "dimensions": "45x20x15mm",
+      "pins": [
+        "VCC",
+        "GND",
+        "TRIG",
+        "ECHO"
+      ],
+      "partId": "22cce757-5afb-4dc1-903b-3803c3014435",
+      "imageUrl": "https://imgs.search.brave.com/dZP-1Dl0YylIVN9Ww4Nr-EIEXR5LCxOGIlkoe6foBX4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYWtl/cnNob3AuaWUvaW1h/Z2UvY2FjaGUvY2F0/YWxvZy9wLzAwMDQ4/LzAwMC01NTB4NTUw/LnBuZy53ZWJw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,Trig,Echo"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=HC-SR04&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 45,
+        "height": 15,
+        "depth": 20
+      },
+      "position3d": {
+        "x": -65,
+        "y": 17.5,
+        "z": 0
+      }
+    },
+    {
+      "id": "hc_sr04_right",
+      "name": "Right Ultrasonic Sensor",
+      "productName": "HC-SR04",
+      "type": "sensor",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 3,
+      "purchaseUrl": "https://www.amazon.com/s?k=HC-SR04",
+      "description": "Detects obstacles to the right of the cane.",
+      "dimensions": "45x20x15mm",
+      "pins": [
+        "VCC",
+        "GND",
+        "TRIG",
+        "ECHO"
+      ],
+      "partId": "22cce757-5afb-4dc1-903b-3803c3014435",
+      "imageUrl": "https://imgs.search.brave.com/dZP-1Dl0YylIVN9Ww4Nr-EIEXR5LCxOGIlkoe6foBX4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYWtl/cnNob3AuaWUvaW1h/Z2UvY2FjaGUvY2F0/YWxvZy9wLzAwMDQ4/LzAwMC01NTB4NTUw/LnBuZy53ZWJw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,Trig,Echo"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=HC-SR04&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 45,
+        "height": 15,
+        "depth": 20
+      },
+      "position3d": {
+        "x": 65,
+        "y": 17.5,
+        "z": 0
+      }
+    },
+    {
+      "id": "vl53l1x_lidar",
+      "name": "Overhang LiDAR Sensor",
+      "productName": "VL53L1X Time-of-Flight Sensor",
+      "type": "sensor",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 14.95,
+      "purchaseUrl": "https://www.adafruit.com/product/3966",
+      "description": "Upward-facing sensor for overhang detection.",
+      "dimensions": "25x10x3mm",
+      "pins": [
+        "VIN",
+        "GND",
+        "SDA",
+        "SCL"
+      ],
+      "partId": "b8d3e424-1c8c-4337-ae87-67063e605ecb",
+      "imageUrl": "https://imgs.search.brave.com/uyae3oKueEsF4tfObxNcj1iKHgU00obwS29GqpNsw3c/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4t/c2hvcC5hZGFmcnVp/dC5jb20veXRpbWcv/dmkvZjRLLWRfdUxJ/YXMvaHFkZWZhdWx0/LmpwZw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "I2C,Power"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=VL53L1X%20Time-of-Flight%20Sensor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 25,
+        "height": 3,
+        "depth": 10
+      },
+      "position3d": {
+        "x": 0,
+        "y": 28,
+        "z": 30
+      }
+    },
+    {
+      "id": "mpu6050_imu",
+      "name": "Cane Angle IMU",
+      "productName": "MPU-6050 Accelerometer Gyroscope",
+      "type": "sensor",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 5,
+      "purchaseUrl": "https://www.amazon.com/s?k=MPU-6050",
+      "description": "Provides cane orientation for contextualizing obstacle data.",
+      "dimensions": "20x15x3mm",
+      "pins": [
+        "VCC",
+        "GND",
+        "SDA",
+        "SCL",
+        "AD0"
+      ],
+      "partId": "cc078965-696b-4998-bc86-6d3f3afff3d5",
+      "imageUrl": "https://imgs.search.brave.com/ugAerOTq5O1qMu-GavM5_EjMoCf4VvZoCRpGfvlNR5I/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTErajdsMWZXMEwu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,SDA,SCL"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=MPU-6050%20Accelerometer%20Gyroscope&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 20,
+        "height": 3,
+        "depth": 15
+      },
+      "position3d": {
+        "x": -25,
+        "y": 25,
+        "z": -25
+      }
+    },
+    {
+      "id": "drv2605l_front",
+      "name": "Front Haptic Controller",
+      "productName": "Adafruit DRV2605L Haptic Driver",
+      "type": "actuator",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 14.95,
+      "purchaseUrl": "https://www.adafruit.com/product/2306",
+      "description": "Drives the front vibrating motor for haptic feedback.",
+      "dimensions": "20x15x2mm",
+      "pins": [
+        "VIN",
+        "GND",
+        "SDA",
+        "SCL",
+        "EN",
+        "OUT+",
+        "OUT-"
+      ],
+      "partId": "b4a39daf-b205-4e02-b236-ac90fbac4fcf",
+      "imageUrl": "https://imgs.search.brave.com/O-hxFGbYIUjjfnGm54D5rQs51y5R8u7Das6X4y1QZSM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9yb2J1/LmluL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI0LzEyLzItNDcu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,SDA,SCL,EN"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Adafruit%20DRV2605L%20Haptic%20Driver&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 20,
+        "height": 2,
+        "depth": 15
+      },
+      "position3d": {
+        "x": 150,
+        "y": 21,
+        "z": 20
+      }
+    },
+    {
+      "id": "drv2605l_left",
+      "name": "Left Haptic Controller",
+      "productName": "Adafruit DRV2605L Haptic Driver",
+      "type": "actuator",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 14.95,
+      "purchaseUrl": "https://www.adafruit.com/product/2306",
+      "description": "Drives the left vibrating motor for haptic feedback.",
+      "dimensions": "20x15x2mm",
+      "pins": [
+        "VIN",
+        "GND",
+        "SDA",
+        "SCL",
+        "EN",
+        "OUT+",
+        "OUT-"
+      ],
+      "partId": "b4a39daf-b205-4e02-b236-ac90fbac4fcf",
+      "imageUrl": "https://imgs.search.brave.com/O-hxFGbYIUjjfnGm54D5rQs51y5R8u7Das6X4y1QZSM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9yb2J1/LmluL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI0LzEyLzItNDcu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,SDA,SCL,EN"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Adafruit%20DRV2605L%20Haptic%20Driver&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 20,
+        "height": 2,
+        "depth": 15
+      },
+      "position3d": {
+        "x": 120,
+        "y": 21,
+        "z": -10
+      }
+    },
+    {
+      "id": "drv2605l_right",
+      "name": "Right Haptic Controller",
+      "productName": "Adafruit DRV2605L Haptic Driver",
+      "type": "actuator",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 14.95,
+      "purchaseUrl": "https://www.adafruit.com/product/2306",
+      "description": "Drives the right vibrating motor for haptic feedback.",
+      "dimensions": "20x15x2mm",
+      "pins": [
+        "VIN",
+        "GND",
+        "SDA",
+        "SCL",
+        "EN",
+        "OUT+",
+        "OUT-"
+      ],
+      "partId": "b4a39daf-b205-4e02-b236-ac90fbac4fcf",
+      "imageUrl": "https://imgs.search.brave.com/O-hxFGbYIUjjfnGm54D5rQs51y5R8u7Das6X4y1QZSM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9yb2J1/LmluL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI0LzEyLzItNDcu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,SDA,SCL,EN"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Adafruit%20DRV2605L%20Haptic%20Driver&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 20,
+        "height": 2,
+        "depth": 15
+      },
+      "position3d": {
+        "x": 180,
+        "y": 21,
+        "z": -10
+      }
+    },
+    {
+      "id": "motor_front",
+      "name": "Front Vibrating Motor",
+      "productName": "Vibrating Mini Motor Disc",
+      "type": "actuator",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 1.95,
+      "purchaseUrl": "https://www.adafruit.com/product/1201",
+      "description": "Provides haptic feedback for front obstacles.",
+      "dimensions": "10x3mm",
+      "pins": [
+        "Power+",
+        "Power-"
+      ],
+      "partId": "750c432f-8b20-4297-9c52-58a5eed9d403",
+      "imageUrl": "https://imgs.search.brave.com/c7yX38JFCa7RoK1ItO3T-x0nfPiUDzxAu-7vWoCr7QQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYWtl/cnMtaHV0LmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOS8w/MS9tYWtlcnMtaHV0/LWFkYWZydWl0LWlu/ZHVzdHJpZXMtdmli/cmF0aW5nLW1pbmkt/bW90b3ItZGlzYy0w/MC0yNDd4MjQ3Lmpw/Zw",
+      "amazonUrl": "https://www.amazon.com/s?k=Vibrating%20Mini%20Motor%20Disc&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 10,
+        "height": 3,
+        "depth": 10
+      },
+      "position3d": {
+        "x": 150,
+        "y": 10,
+        "z": 20
+      }
+    },
+    {
+      "id": "motor_left",
+      "name": "Left Vibrating Motor",
+      "productName": "Vibrating Mini Motor Disc",
+      "type": "actuator",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 1.95,
+      "purchaseUrl": "https://www.adafruit.com/product/1201",
+      "description": "Provides haptic feedback for left obstacles.",
+      "dimensions": "10x3mm",
+      "pins": [
+        "Power+",
+        "Power-"
+      ],
+      "partId": "750c432f-8b20-4297-9c52-58a5eed9d403",
+      "imageUrl": "https://imgs.search.brave.com/c7yX38JFCa7RoK1ItO3T-x0nfPiUDzxAu-7vWoCr7QQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYWtl/cnMtaHV0LmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOS8w/MS9tYWtlcnMtaHV0/LWFkYWZydWl0LWlu/ZHVzdHJpZXMtdmli/cmF0aW5nLW1pbmkt/bW90b3ItZGlzYy0w/MC0yNDd4MjQ3Lmpw/Zw",
+      "amazonUrl": "https://www.amazon.com/s?k=Vibrating%20Mini%20Motor%20Disc&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 10,
+        "height": 3,
+        "depth": 10
+      },
+      "position3d": {
+        "x": 120,
+        "y": 10,
+        "z": -10
+      }
+    },
+    {
+      "id": "motor_right",
+      "name": "Right Vibrating Motor",
+      "productName": "Vibrating Mini Motor Disc",
+      "type": "actuator",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 1.95,
+      "purchaseUrl": "https://www.adafruit.com/product/1201",
+      "description": "Provides haptic feedback for right obstacles.",
+      "dimensions": "10x3mm",
+      "pins": [
+        "Power+",
+        "Power-"
+      ],
+      "partId": "750c432f-8b20-4297-9c52-58a5eed9d403",
+      "imageUrl": "https://imgs.search.brave.com/c7yX38JFCa7RoK1ItO3T-x0nfPiUDzxAu-7vWoCr7QQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYWtl/cnMtaHV0LmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOS8w/MS9tYWtlcnMtaHV0/LWFkYWZydWl0LWlu/ZHVzdHJpZXMtdmli/cmF0aW5nLW1pbmkt/bW90b3ItZGlzYy0w/MC0yNDd4MjQ3Lmpw/Zw",
+      "amazonUrl": "https://www.amazon.com/s?k=Vibrating%20Mini%20Motor%20Disc&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 10,
+        "height": 3,
+        "depth": 10
+      },
+      "position3d": {
+        "x": 180,
+        "y": 10,
+        "z": -10
+      }
+    },
+    {
+      "id": "lipo_battery",
+      "name": "LiPo Battery",
+      "productName": "3.7V 2000mAh LiPo Battery",
+      "type": "power",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 10,
+      "purchaseUrl": "https://www.amazon.com/s?k=3.7V+2000mAh+LiPo+Battery",
+      "description": "Main power source for the device (choice: maximum battery life).",
+      "dimensions": "50x34x6mm",
+      "pins": [
+        "POS",
+        "NEG"
+      ],
+      "partId": "6ed19a6a-c1d6-4305-ac3b-451baff2f13f",
+      "imageUrl": "https://imgs.search.brave.com/w-WNqN2i2XgLsodRydZgNqIaliaMaKZQTwpSuMynvAc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZnVzcG93ZXIuY29t/L3VwbG9hZHMvcHNk/LXByb2R1Y3RzLTEt/MzAweDMwMC5wbmc",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "+,-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=3.7V%202000mAh%20LiPo%20Battery&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 50,
+        "height": 6,
+        "depth": 34
+      },
+      "position3d": {
+        "x": -20,
+        "y": 3,
+        "z": 15
+      }
+    },
+    {
+      "id": "tp4056_charger",
+      "name": "LiPo Charger Module",
+      "productName": "TP4056 USB-C LiPo Charger",
+      "type": "power",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 2,
+      "purchaseUrl": "https://www.amazon.com/s?k=TP4056+USB-C+charger",
+      "description": "Handles charging of the LiPo battery via USB-C.",
+      "dimensions": "25x17x5mm",
+      "pins": [
+        "USB-C IN",
+        "BAT+",
+        "BAT-",
+        "OUT+",
+        "OUT-",
+        "GND"
+      ],
+      "partId": "e115b5c3-ccfa-4a11-9c5b-96dbaee5c80a",
+      "imageUrl": "https://imgs.search.brave.com/GhNOMlgp6EYkPozAXDQCU2w-G6npyFZtnvMCr9mq1zg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ybG9w/ZXp4bC5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMTgvMDUv/dHA0MDU2Ym9hcmRz/LmpwZw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "VCC,GND,BAT+,BAT-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=TP4056%20USB-C%20LiPo%20Charger&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 25,
+        "height": 5,
+        "depth": 17
+      },
+      "position3d": {
+        "x": 35,
+        "y": 25,
+        "z": 15
+      }
+    },
+    {
+      "id": "mt3608_boost",
+      "name": "5V Boost Converter",
+      "productName": "MT3608 DC-DC Boost Converter",
+      "type": "power",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 1.5,
+      "purchaseUrl": "https://www.amazon.com/s?k=MT3608+boost+converter",
+      "description": "Boosts LiPo voltage to 5V for ultrasonic sensors.",
+      "dimensions": "37x17x7mm",
+      "pins": [
+        "VIN+",
+        "VIN-",
+        "VOUT+",
+        "VOUT-"
+      ],
+      "partId": "7bd5d177-2f00-48d7-bc40-2ffe2c674997",
+      "imageUrl": "https://imgs.search.brave.com/c25z1Mdzy0dN25ct2jLjviCyMyw7fjd8ARqzeU32Jdc/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9rdW5r/dW5lLmNvLnVrL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDIxLzEy/L01UMzYwOC1EQy1E/Qy1Wb2x0YWdlLVN0/ZXAtVXAtQWRqdXN0/YWJsZS1Cb29zdGVy/LTE1MHgxNTAuanBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "IN+,IN-,OUT+,OUT-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=MT3608%20DC-DC%20Boost%20Converter&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 37,
+        "height": 7,
+        "depth": 17
+      },
+      "position3d": {
+        "x": 35,
+        "y": 25,
+        "z": -15
+      }
+    },
+    {
+      "id": "r1_vd_front",
+      "name": "Front Echo Resistor 1",
+      "productName": "1k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=1k+ohm+resistor",
+      "description": "Part of voltage divider for Front HC-SR04 ECHO pin.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "dca72d0c-018c-4937-95d4-21ec7cb389f1",
+      "imageUrl": "https://imgs.search.brave.com/5jsOnIo5WltN22KpyJJKEjU9e3hIsffJgToPjS5wlAs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qYWJi/YXJlbGVjdHJvbmlj/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMDkvUkVT/SVNUT1ItQVJSQVkt/MTgyLTEuOEstT0hN/LTFQRVIxMFctU01E/MDYwMy0zMDB4MzAw/LmpwZw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "R1,R2"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=1k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "r2_vd_front",
+      "name": "Front Echo Resistor 2",
+      "productName": "2k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=2k+ohm+resistor",
+      "description": "Part of voltage divider for Front HC-SR04 ECHO pin.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "3afd2819-156b-436e-9217-179cbe146c82",
+      "imageUrl": "https://imgs.search.brave.com/ghsZ8n7K17lpC3h-gNjWrIZO6DSM4b2GKpxeqTofs9w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qYWJi/YXJlbGVjdHJvbmlj/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMTAvUkVT/SVNUT1ItMzBBLTIw/MC1PSE0tMS0xUEVS/MTBXLVNFVEVOR0FI/LVNNRDA2MDMtMzAw/eDMwMC5qcGc",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "P1,P2"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=2k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "r1_vd_left",
+      "name": "Left Echo Resistor 1",
+      "productName": "1k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=1k+ohm+resistor",
+      "description": "Part of voltage divider for Left HC-SR04 ECHO pin.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "dca72d0c-018c-4937-95d4-21ec7cb389f1",
+      "imageUrl": "https://imgs.search.brave.com/5jsOnIo5WltN22KpyJJKEjU9e3hIsffJgToPjS5wlAs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qYWJi/YXJlbGVjdHJvbmlj/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMDkvUkVT/SVNUT1ItQVJSQVkt/MTgyLTEuOEstT0hN/LTFQRVIxMFctU01E/MDYwMy0zMDB4MzAw/LmpwZw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "R1,R2"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=1k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "r2_vd_left",
+      "name": "Left Echo Resistor 2",
+      "productName": "2k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=2k+ohm+resistor",
+      "description": "Part of voltage divider for Left HC-SR04 ECHO pin.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "3afd2819-156b-436e-9217-179cbe146c82",
+      "imageUrl": "https://imgs.search.brave.com/ghsZ8n7K17lpC3h-gNjWrIZO6DSM4b2GKpxeqTofs9w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qYWJi/YXJlbGVjdHJvbmlj/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMTAvUkVT/SVNUT1ItMzBBLTIw/MC1PSE0tMS0xUEVS/MTBXLVNFVEVOR0FI/LVNNRDA2MDMtMzAw/eDMwMC5qcGc",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "P1,P2"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=2k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "r1_vd_right",
+      "name": "Right Echo Resistor 1",
+      "productName": "1k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=1k+ohm+resistor",
+      "description": "Part of voltage divider for Right HC-SR04 ECHO pin.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "dca72d0c-018c-4937-95d4-21ec7cb389f1",
+      "imageUrl": "https://imgs.search.brave.com/5jsOnIo5WltN22KpyJJKEjU9e3hIsffJgToPjS5wlAs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qYWJi/YXJlbGVjdHJvbmlj/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMDkvUkVT/SVNUT1ItQVJSQVkt/MTgyLTEuOEstT0hN/LTFQRVIxMFctU01E/MDYwMy0zMDB4MzAw/LmpwZw",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "R1,R2"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=1k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "r2_vd_right",
+      "name": "Right Echo Resistor 2",
+      "productName": "2k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=2k+ohm+resistor",
+      "description": "Part of voltage divider for Right HC-SR04 ECHO pin.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "3afd2819-156b-436e-9217-179cbe146c82",
+      "imageUrl": "https://imgs.search.brave.com/ghsZ8n7K17lpC3h-gNjWrIZO6DSM4b2GKpxeqTofs9w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qYWJi/YXJlbGVjdHJvbmlj/cy5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMTAvUkVT/SVNUT1ItMzBBLTIw/MC1PSE0tMS0xUEVS/MTBXLVNFVEVOR0FI/LVNNRDA2MDMtMzAw/eDMwMC5qcGc",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "P1,P2"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=2k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "r_pullup_scl",
+      "name": "I2C SCL Pull-up",
+      "productName": "4.7k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=4.7k+ohm+resistor",
+      "description": "Pull-up resistor for I2C SCL line.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "068b0c7b-4c75-4274-a7fe-28d139e59b78",
+      "imageUrl": "https://imgs.search.brave.com/XZQk4ZlPW919jF57ZudH_jB9dKfRnJtXjl2ZLa2y02k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL2lt/YWdlcy9nL1d2c0FB/T1N3SWdOWHFyZ0gv/cy1sNTAwLmpwZw",
+      "amazonUrl": "https://www.amazon.com/s?k=4.7k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "r_pullup_sda",
+      "name": "I2C SDA Pull-up",
+      "productName": "4.7k Ohm Resistor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=4.7k+ohm+resistor",
+      "description": "Pull-up resistor for I2C SDA line.",
+      "dimensions": "6x2x2mm",
+      "pins": [],
+      "partId": "068b0c7b-4c75-4274-a7fe-28d139e59b78",
+      "imageUrl": "https://imgs.search.brave.com/XZQk4ZlPW919jF57ZudH_jB9dKfRnJtXjl2ZLa2y02k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL2lt/YWdlcy9nL1d2c0FB/T1N3SWdOWHFyZ0gv/cy1sNTAwLmpwZw",
+      "amazonUrl": "https://www.amazon.com/s?k=4.7k%20Ohm%20Resistor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "cap_decouple_mcu",
+      "name": "MCU Decoupling Cap",
+      "productName": "100nF Ceramic Capacitor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=100nF+ceramic+capacitor",
+      "description": "Decoupling capacitor for ESP32-S3 3.3V rail.",
+      "dimensions": "3x2x2mm",
+      "pins": [],
+      "partId": "c7f7ae8f-57bc-441e-b454-c4dd1319dcf0",
+      "imageUrl": "https://imgs.search.brave.com/MvetV-Al08CSWZ3TdXJ14c-0bMSnGZFlJlzceBSQxV8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF1VzljYkowMEwu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "+,-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=100nF%20Ceramic%20Capacitor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "cap_decouple_lidar",
+      "name": "LiDAR Decoupling Cap",
+      "productName": "100nF Ceramic Capacitor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=100nF+ceramic+capacitor",
+      "description": "Decoupling capacitor for VL53L1X 3.3V rail.",
+      "dimensions": "3x2x2mm",
+      "pins": [],
+      "partId": "c7f7ae8f-57bc-441e-b454-c4dd1319dcf0",
+      "imageUrl": "https://imgs.search.brave.com/MvetV-Al08CSWZ3TdXJ14c-0bMSnGZFlJlzceBSQxV8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF1VzljYkowMEwu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "+,-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=100nF%20Ceramic%20Capacitor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "cap_decouple_imu",
+      "name": "IMU Decoupling Cap",
+      "productName": "100nF Ceramic Capacitor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=100nF+ceramic+capacitor",
+      "description": "Decoupling capacitor for MPU-6050 3.3V rail.",
+      "dimensions": "3x2x2mm",
+      "pins": [],
+      "partId": "c7f7ae8f-57bc-441e-b454-c4dd1319dcf0",
+      "imageUrl": "https://imgs.search.brave.com/MvetV-Al08CSWZ3TdXJ14c-0bMSnGZFlJlzceBSQxV8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF1VzljYkowMEwu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "+,-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=100nF%20Ceramic%20Capacitor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "cap_decouple_haptic1",
+      "name": "Haptic DRV1 Decoupling Cap",
+      "productName": "100nF Ceramic Capacitor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=100nF+ceramic+capacitor",
+      "description": "Decoupling capacitor for DRV2605L #1 3.3V rail.",
+      "dimensions": "3x2x2mm",
+      "pins": [],
+      "partId": "c7f7ae8f-57bc-441e-b454-c4dd1319dcf0",
+      "imageUrl": "https://imgs.search.brave.com/MvetV-Al08CSWZ3TdXJ14c-0bMSnGZFlJlzceBSQxV8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF1VzljYkowMEwu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "+,-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=100nF%20Ceramic%20Capacitor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "cap_decouple_haptic2",
+      "name": "Haptic DRV2 Decoupling Cap",
+      "productName": "100nF Ceramic Capacitor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=100nF+ceramic+capacitor",
+      "description": "Decoupling capacitor for DRV2605L #2 3.3V rail.",
+      "dimensions": "3x2x2mm",
+      "pins": [],
+      "partId": "c7f7ae8f-57bc-441e-b454-c4dd1319dcf0",
+      "imageUrl": "https://imgs.search.brave.com/MvetV-Al08CSWZ3TdXJ14c-0bMSnGZFlJlzceBSQxV8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF1VzljYkowMEwu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "+,-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=100nF%20Ceramic%20Capacitor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "cap_decouple_haptic3",
+      "name": "Haptic DRV3 Decoupling Cap",
+      "productName": "100nF Ceramic Capacitor",
+      "type": "other",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.digikey.com/en/products/result?keywords=100nF+ceramic+capacitor",
+      "description": "Decoupling capacitor for DRV2605L #3 3.3V rail.",
+      "dimensions": "3x2x2mm",
+      "pins": [],
+      "partId": "c7f7ae8f-57bc-441e-b454-c4dd1319dcf0",
+      "imageUrl": "https://imgs.search.brave.com/MvetV-Al08CSWZ3TdXJ14c-0bMSnGZFlJlzceBSQxV8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF1VzljYkowMEwu/anBn",
+      "research": {
+        "specs": [
+          {
+            "label": "pins",
+            "value": "+,-"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=100nF%20Ceramic%20Capacitor&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "cane_main_enclosure_base",
+      "name": "Main Enclosure Base",
+      "productName": "Custom 3D Print",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 5,
+      "purchaseUrl": "https://www.printables.com/s?q=cane+attachment+enclosure",
+      "description": "3D printed base housing for MCU, power modules, IMU, LiDAR, and mounting points for ultrasonic sensors. Includes angled mount for LiDAR and cutouts for USB-C.",
+      "dimensions": "120x70x40mm",
+      "material": "PETG",
+      "printSettings": "0.2mm layer height, 20% infill",
+      "partId": "f0806e81-7ac5-43e7-b9b5-3cc71879e884",
+      "imageUrl": "https://imgs.search.brave.com/PbXuFr6NzSeoeAKtDzwFGFvYVJXWS5Glqx0QqF8seNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Zp/ZGVvL3VwbG9hZC9z/b18wLjAsdF9naWdf/Y2FyZHNfd2ViL25k/aW9saXFrcXJoOHdz/d25qdnZvLnBuZw",
+      "research": {
+        "specs": [
+          {
+            "label": "print_settings",
+            "value": "Infill 50%, Layer Height 0.2mm, No Supports"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Custom%203D%20Print&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 120,
+        "height": 40,
+        "depth": 70
+      },
+      "position3d": {
+        "x": 0,
+        "y": 20,
+        "z": 0
+      }
+    },
+    {
+      "id": "cane_main_enclosure_lid",
+      "name": "Main Enclosure Lid",
+      "productName": "Custom 3D Print",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 3,
+      "purchaseUrl": "https://www.printables.com/s?q=cane+attachment+enclosure+lid",
+      "description": "3D printed lid for the main enclosure, designed to cover and protect the internal electronics.",
+      "dimensions": "120x70x10mm",
+      "material": "PETG",
+      "printSettings": "0.2mm layer height, 15% infill",
+      "partId": "f0806e81-7ac5-43e7-b9b5-3cc71879e884",
+      "imageUrl": "https://imgs.search.brave.com/PbXuFr6NzSeoeAKtDzwFGFvYVJXWS5Glqx0QqF8seNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Zp/ZGVvL3VwbG9hZC9z/b18wLjAsdF9naWdf/Y2FyZHNfd2ViL25k/aW9saXFrcXJoOHdz/d25qdnZvLnBuZw",
+      "research": {
+        "specs": [
+          {
+            "label": "print_settings",
+            "value": "Infill 50%, Layer Height 0.2mm, No Supports"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Custom%203D%20Print&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 120,
+        "height": 10,
+        "depth": 70
+      },
+      "position3d": {
+        "x": 0,
+        "y": 45,
+        "z": 0
+      }
+    },
+    {
+      "id": "ultrasonic_bezel_front",
+      "name": "Front Ultrasonic Bezel",
+      "productName": "Custom 3D Print",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 0.5,
+      "purchaseUrl": "https://www.printables.com/s?q=hc-sr04+bezel",
+      "description": "3D printed bezel to securely mount and aim the front HC-SR04 sensor in the enclosure.",
+      "dimensions": "50x25x10mm",
+      "material": "PETG",
+      "printSettings": "0.2mm layer height, 20% infill",
+      "partId": "f0806e81-7ac5-43e7-b9b5-3cc71879e884",
+      "imageUrl": "https://imgs.search.brave.com/PbXuFr6NzSeoeAKtDzwFGFvYVJXWS5Glqx0QqF8seNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Zp/ZGVvL3VwbG9hZC9z/b18wLjAsdF9naWdf/Y2FyZHNfd2ViL25k/aW9saXFrcXJoOHdz/d25qdnZvLnBuZw",
+      "research": {
+        "specs": [
+          {
+            "label": "print_settings",
+            "value": "Infill 50%, Layer Height 0.2mm, No Supports"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Custom%203D%20Print&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 50,
+        "height": 10,
+        "depth": 25
+      },
+      "position3d": {
+        "x": 0,
+        "y": 15,
+        "z": 45
+      }
+    },
+    {
+      "id": "ultrasonic_bezel_left",
+      "name": "Left Ultrasonic Bezel",
+      "productName": "Custom 3D Print",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 0.5,
+      "purchaseUrl": "https://www.printables.com/s?q=hc-sr04+bezel",
+      "description": "3D printed bezel to securely mount and aim the left HC-SR04 sensor in the enclosure.",
+      "dimensions": "50x25x10mm",
+      "material": "PETG",
+      "printSettings": "0.2mm layer height, 20% infill",
+      "partId": "f0806e81-7ac5-43e7-b9b5-3cc71879e884",
+      "imageUrl": "https://imgs.search.brave.com/PbXuFr6NzSeoeAKtDzwFGFvYVJXWS5Glqx0QqF8seNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Zp/ZGVvL3VwbG9hZC9z/b18wLjAsdF9naWdf/Y2FyZHNfd2ViL25k/aW9saXFrcXJoOHdz/d25qdnZvLnBuZw",
+      "research": {
+        "specs": [
+          {
+            "label": "print_settings",
+            "value": "Infill 50%, Layer Height 0.2mm, No Supports"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Custom%203D%20Print&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 50,
+        "height": 10,
+        "depth": 25
+      },
+      "position3d": {
+        "x": -65,
+        "y": 15,
+        "z": 0
+      }
+    },
+    {
+      "id": "ultrasonic_bezel_right",
+      "name": "Right Ultrasonic Bezel",
+      "productName": "Custom 3D Print",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 0.5,
+      "purchaseUrl": "https://www.printables.com/s?q=hc-sr04+bezel",
+      "description": "3D printed bezel to securely mount and aim the right HC-SR04 sensor in the enclosure.",
+      "dimensions": "50x25x10mm",
+      "material": "PETG",
+      "printSettings": "0.2mm layer height, 20% infill",
+      "partId": "f0806e81-7ac5-43e7-b9b5-3cc71879e884",
+      "imageUrl": "https://imgs.search.brave.com/PbXuFr6NzSeoeAKtDzwFGFvYVJXWS5Glqx0QqF8seNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Zp/ZGVvL3VwbG9hZC9z/b18wLjAsdF9naWdf/Y2FyZHNfd2ViL25k/aW9saXFrcXJoOHdz/d25qdnZvLnBuZw",
+      "research": {
+        "specs": [
+          {
+            "label": "print_settings",
+            "value": "Infill 50%, Layer Height 0.2mm, No Supports"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Custom%203D%20Print&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 50,
+        "height": 10,
+        "depth": 25
+      },
+      "position3d": {
+        "x": 65,
+        "y": 15,
+        "z": 0
+      }
+    },
+    {
+      "id": "cane_attachment_clamp",
+      "name": "Cane Mounting Clamp",
+      "productName": "Custom 3D Print",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 2.5,
+      "purchaseUrl": "https://www.printables.com/s?q=cane+clamp+mount",
+      "description": "3D printed clamp mechanism to firmly attach the main enclosure assembly to the cane shaft.",
+      "dimensions": "70x50x30mm",
+      "material": "PETG",
+      "printSettings": "0.2mm layer height, 40% infill",
+      "partId": "f0806e81-7ac5-43e7-b9b5-3cc71879e884",
+      "imageUrl": "https://imgs.search.brave.com/PbXuFr6NzSeoeAKtDzwFGFvYVJXWS5Glqx0QqF8seNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Zp/ZGVvL3VwbG9hZC9z/b18wLjAsdF9naWdf/Y2FyZHNfd2ViL25k/aW9saXFrcXJoOHdz/d25qdnZvLnBuZw",
+      "research": {
+        "specs": [
+          {
+            "label": "print_settings",
+            "value": "Infill 50%, Layer Height 0.2mm, No Supports"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Custom%203D%20Print&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 70,
+        "height": 30,
+        "depth": 50
+      },
+      "position3d": {
+        "x": 0,
+        "y": 30,
+        "z": -55
+      }
+    },
+    {
+      "id": "haptic_wristband_assembly",
+      "name": "Haptic Wristband/Grip Assembly",
+      "productName": "Custom 3D Print",
+      "type": "3d_printed",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 7,
+      "purchaseUrl": "https://www.printables.com/s?q=haptic+feedback+wristband",
+      "description": "Ergonomic 3D printed wristband or handle grip housing for the three haptic controllers and vibrating motors, providing directional feedback to the user.",
+      "dimensions": "100x60x20mm",
+      "material": "TPU",
+      "printSettings": "0.2mm layer height, 25% infill, flexible filament",
+      "partId": "f0806e81-7ac5-43e7-b9b5-3cc71879e884",
+      "imageUrl": "https://imgs.search.brave.com/PbXuFr6NzSeoeAKtDzwFGFvYVJXWS5Glqx0QqF8seNg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Zp/ZGVvL3VwbG9hZC9z/b18wLjAsdF9naWdf/Y2FyZHNfd2ViL25k/aW9saXFrcXJoOHdz/d25qdnZvLnBuZw",
+      "research": {
+        "specs": [
+          {
+            "label": "print_settings",
+            "value": "Infill 50%, Layer Height 0.2mm, No Supports"
+          }
+        ]
+      },
+      "amazonUrl": "https://www.amazon.com/s?k=Custom%203D%20Print&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "boundingBox": {
+        "width": 100,
+        "height": 20,
+        "depth": 60
+      },
+      "position3d": {
+        "x": 150,
+        "y": 10,
+        "z": 0
+      }
+    },
+    {
+      "id": "m2_standoffs_pcb",
+      "name": "M2 PCB Standoffs",
+      "productName": "M2 Nylon Standoffs Assortment",
+      "type": "misc",
+      "category": "mechanical",
+      "quantity": 12,
+      "estimatedCost": 0.15,
+      "purchaseUrl": "https://www.amazon.com/s?k=m2+nylon+standoffs",
+      "description": "Nylon standoffs for mounting various PCBs (ESP32-S3, power modules, IMU, LiDAR, DRV2605L boards) within their respective enclosures.",
+      "dimensions": "M2x10mm",
+      "material": "Nylon",
+      "partId": "129e4cec-b94e-4c2c-9d3d-aa24cb0eb98d",
+      "imageUrl": "https://imgs.search.brave.com/gzCHD1cZthmC8DcK02Kwosnplp8PdQ-BD14biGKcPro/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtbmEuc3NsLWlt/YWdlcy1hbWF6b24u/Y29tL2ltYWdlcy9J/LzcxS0hPZVA3NmRM/LmpwZw",
+      "amazonUrl": "https://www.amazon.com/s?k=M2%20Nylon%20Standoffs%20Assortment&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "m2_screws_pcb",
+      "name": "M2 PCB Mounting Screws",
+      "productName": "M2 Machine Screws",
+      "type": "misc",
+      "category": "mechanical",
+      "quantity": 12,
+      "estimatedCost": 0.08,
+      "purchaseUrl": "https://www.amazon.com/s?k=m2+machine+screws",
+      "description": "Screws for securing PCBs to standoffs and standoffs to 3D printed parts.",
+      "dimensions": "M2x6mm",
+      "material": "Stainless Steel",
+      "partId": "e4719d86-e249-44f9-9fce-2d665927830f",
+      "imageUrl": "https://imgs.search.brave.com/hDBxOCSS2PoIPz0R75yHiUWedbMvm9WykkgVPo8Poiw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/YWxiYW55Y291bnR5/ZmFzdGVuZXJzLmNv/bS9tZWRpYS9ncmFw/aGljcy8wMDAwMDAw/MS9QaGlsbGlwcy1Q/YW4tSGVhZC1NYWNo/aW5lLVNjcmV3cy0x/OC04U1MtUHJvZHVj/dC0yLShSRVNJWkUp/LW1pbi5qcGc_dHM9/MTc1NTkwOTE5OQ",
+      "amazonUrl": "https://www.amazon.com/s?k=M2%20Machine%20Screws&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "m3_screws_enclosure",
+      "name": "M3 Enclosure Screws",
+      "productName": "M3 Pan Head Screws",
+      "type": "misc",
+      "category": "mechanical",
+      "quantity": 6,
+      "estimatedCost": 0.1,
+      "purchaseUrl": "https://www.amazon.com/s?k=m3+pan+head+screws",
+      "description": "Screws for assembling the main enclosure lid to its base and the cane attachment clamp.",
+      "dimensions": "M3x12mm",
+      "material": "Stainless Steel",
+      "partId": "2bc24878-e8e8-4763-9e8c-5ad4fcd72822",
+      "imageUrl": "https://imgs.search.brave.com/2P6tzN4XPSXvxHJtlVFvW6cp01pjYH6rl6yCsKFbB9M/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/YWxiYW55Y291bnR5/ZmFzdGVuZXJzLmNv/bS9tZWRpYS9ncmFw/aGljcy8wMDAwMDAw/MS9QaGlsbGlwcy1Q/YW4tSGVhZC1NYWNo/aW5lLVNjcmV3cy0x/OC04U1MtUHJvZHVj/dC00LShSRVNJWkUp/LW1pbi5qcGc_dHM9/MTc1NTkwOTE5OQ",
+      "amazonUrl": "https://www.amazon.com/s?k=M3%20Pan%20Head%20Screws&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "m3_nuts_enclosure",
+      "name": "M3 Enclosure Nuts",
+      "productName": "M3 Hex Nuts",
+      "type": "misc",
+      "category": "mechanical",
+      "quantity": 2,
+      "estimatedCost": 0.05,
+      "purchaseUrl": "https://www.amazon.com/s?k=m3+hex+nuts",
+      "description": "Nuts for securing the cane attachment clamp.",
+      "dimensions": "M3",
+      "material": "Stainless Steel",
+      "partId": "c3dca189-2353-43a1-b760-66b6cefe0032",
+      "imageUrl": "https://imgs.search.brave.com/vg1gs-21zLYE55jjgSzVvS2M2zNf5sIsOioavDODdsY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF3LVNkcmlRdkwu/anBn",
+      "amazonUrl": "https://www.amazon.com/s?k=M3%20Hex%20Nuts&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "velcro_strap_wristband",
+      "name": "Wristband Velcro Strap",
+      "productName": "Velcro One-Wrap Cable Ties",
+      "type": "misc",
+      "category": "mechanical",
+      "quantity": 1,
+      "estimatedCost": 3,
+      "purchaseUrl": "https://www.amazon.com/s?k=velcro+one+wrap+strap",
+      "description": "Adjustable hook-and-loop fastener for securing the haptic wristband assembly to the user's wrist or cane handle.",
+      "dimensions": "200x20x2mm",
+      "material": "Nylon/Polyester",
+      "partId": "7cfd685f-99bf-4dd9-8a43-3cac0dde0f5e",
+      "imageUrl": "https://imgs.search.brave.com/0Vhhge0pwc4uHK3qkkDvyOBMR8HwDTrFa-y3cX965NM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL2lt/YWdlcy9nL1NyQUFB/ZVN3UWRGbzNMMTcv/cy1sMjI1LmpwZw",
+      "amazonUrl": "https://www.amazon.com/s?k=Velcro%20One-Wrap%20Cable%20Ties&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl"
+    },
+    {
+      "id": "seeed_xiao_esp32s3",
+      "name": "Main Controller",
+      "productName": "Seeed Studio XIAO ESP32S3",
+      "type": "mcu",
+      "category": "electrical",
+      "quantity": 1,
+      "estimatedCost": 8.29,
+      "purchaseUrl": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-p-5632.html",
+      "description": "Compact ESP32-S3 development board with rich peripherals, serving as the new main controller for the project.",
+      "dimensions": "21x17.5x5mm",
+      "pins": [
+        "5V",
+        "3V3",
+        "GND",
+        "D0",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10"
+      ],
+      "amazonUrl": "https://www.amazon.com/s?k=Seeed%20Studio%20XIAO%20ESP32S3&linkCode=ll2&tag=blueprintam-20&linkId=4ccf4163514d07f9bf547ac1c23fd3e0&language=en_US&ref_=as_li_ss_tl",
+      "imageUrl": "https://imgs.search.brave.com/UGOANatd_PjT_D5CmcmEIpyB1qN4LgdFtDQbu_gVxLc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vdGVjaGll/c21zLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNi8wMS94/aWFvYzUtNC53ZWJw/P2ZpdD04MDAsODAw/JnNzbD0x",
+      "boundingBox": {
+        "width": 21,
+        "height": 5,
+        "depth": 17.5
+      },
+      "position3d": {
+        "x": 0,
+        "y": 25,
+        "z": 0
+      }
+    }
+  ],
+  "electricalConnections": [
+    {
+      "source": "lipo_battery",
+      "target": "tp4056_charger",
+      "type": "power",
+      "voltage": "3.7V - 4.2V max Charge"
+    },
+    {
+      "source": "tp4056_charger",
+      "target": "mt3608_boost",
+      "type": "power",
+      "label": "BAT_OUT",
+      "voltage": "3.7V - 4.2V"
+    },
+    {
+      "source": "mt3608_boost",
+      "target": "hc_sr04_front",
+      "type": "power",
+      "label": "5V_RAIL",
+      "voltage": "5V"
+    },
+    {
+      "source": "mt3608_boost",
+      "target": "hc_sr04_left",
+      "type": "power",
+      "label": "5V_RAIL",
+      "voltage": "5V"
+    },
+    {
+      "source": "mt3608_boost",
+      "target": "hc_sr04_right",
+      "type": "power",
+      "label": "5V_RAIL",
+      "voltage": "5V"
+    },
+    {
+      "source": "hc_sr04_front",
+      "target": "r1_vd_front",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "ECHO"
+    },
+    {
+      "source": "r1_vd_front",
+      "target": "r2_vd_front",
+      "type": "data",
+      "protocol": "GPIO"
+    },
+    {
+      "source": "hc_sr04_left",
+      "target": "r1_vd_left",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "ECHO"
+    },
+    {
+      "source": "r1_vd_left",
+      "target": "r2_vd_left",
+      "type": "data",
+      "protocol": "GPIO"
+    },
+    {
+      "source": "hc_sr04_right",
+      "target": "r1_vd_right",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "ECHO"
+    },
+    {
+      "source": "r1_vd_right",
+      "target": "r2_vd_right",
+      "type": "data",
+      "protocol": "GPIO"
+    },
+    {
+      "source": "drv2605l_front",
+      "target": "motor_front",
+      "type": "power",
+      "label": "Motor Drive",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "drv2605l_left",
+      "target": "motor_left",
+      "type": "power",
+      "label": "Motor Drive",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "drv2605l_right",
+      "target": "motor_right",
+      "type": "power",
+      "label": "Motor Drive",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "vl53l1x_lidar",
+      "target": "cap_decouple_lidar",
+      "type": "power",
+      "label": "Decoupling",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "mpu6050_imu",
+      "target": "cap_decouple_imu",
+      "type": "power",
+      "label": "Decoupling",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "drv2605l_front",
+      "target": "cap_decouple_haptic1",
+      "type": "power",
+      "label": "Decoupling",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "drv2605l_left",
+      "target": "cap_decouple_haptic2",
+      "type": "power",
+      "label": "Decoupling",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "drv2605l_right",
+      "target": "cap_decouple_haptic3",
+      "type": "power",
+      "label": "Decoupling",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "mt3608_boost",
+      "target": "seeed_xiao_esp32s3",
+      "type": "power",
+      "voltage": "5V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "vl53l1x_lidar",
+      "type": "power",
+      "sourcePin": "3V3",
+      "targetPin": "VIN",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "mpu6050_imu",
+      "type": "power",
+      "sourcePin": "3V3",
+      "targetPin": "VCC",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_front",
+      "type": "power",
+      "sourcePin": "3V3",
+      "targetPin": "VIN",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_left",
+      "type": "power",
+      "sourcePin": "3V3",
+      "targetPin": "VIN",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_right",
+      "type": "power",
+      "sourcePin": "3V3",
+      "targetPin": "VIN",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "hc_sr04_front",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "D0",
+      "targetPin": "TRIG"
+    },
+    {
+      "source": "r1_vd_front",
+      "target": "seeed_xiao_esp32s3",
+      "type": "data",
+      "protocol": "GPIO",
+      "targetPin": "D1"
+    },
+    {
+      "source": "r2_vd_front",
+      "target": "seeed_xiao_esp32s3",
+      "type": "power",
+      "targetPin": "GND",
+      "voltage": "0V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "hc_sr04_left",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "D2",
+      "targetPin": "TRIG"
+    },
+    {
+      "source": "r1_vd_left",
+      "target": "seeed_xiao_esp32s3",
+      "type": "data",
+      "protocol": "GPIO",
+      "targetPin": "D3"
+    },
+    {
+      "source": "r2_vd_left",
+      "target": "seeed_xiao_esp32s3",
+      "type": "power",
+      "targetPin": "GND",
+      "voltage": "0V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "hc_sr04_right",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "D6",
+      "targetPin": "TRIG"
+    },
+    {
+      "source": "r1_vd_right",
+      "target": "seeed_xiao_esp32s3",
+      "type": "data",
+      "protocol": "GPIO",
+      "targetPin": "D7"
+    },
+    {
+      "source": "r2_vd_right",
+      "target": "seeed_xiao_esp32s3",
+      "type": "power",
+      "targetPin": "GND",
+      "voltage": "0V"
+    },
+    {
+      "source": "mpu6050_imu",
+      "target": "seeed_xiao_esp32s3",
+      "type": "power",
+      "sourcePin": "GND",
+      "targetPin": "GND",
+      "voltage": "0V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "vl53l1x_lidar",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D4",
+      "targetPin": "SDA"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "vl53l1x_lidar",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D5",
+      "targetPin": "SCL"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "mpu6050_imu",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D4",
+      "targetPin": "SDA"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "mpu6050_imu",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D5",
+      "targetPin": "SCL"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_front",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D4",
+      "targetPin": "SDA"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_front",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D5",
+      "targetPin": "SCL"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_left",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D4",
+      "targetPin": "SDA"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_left",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D5",
+      "targetPin": "SCL"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_right",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D4",
+      "targetPin": "SDA"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_right",
+      "type": "data",
+      "protocol": "I2C",
+      "sourcePin": "D5",
+      "targetPin": "SCL"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_front",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "D8",
+      "targetPin": "EN"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_left",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "D9",
+      "targetPin": "EN"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "drv2605l_right",
+      "type": "data",
+      "protocol": "GPIO",
+      "sourcePin": "D10",
+      "targetPin": "EN"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "r_pullup_sda",
+      "type": "data",
+      "sourcePin": "D4",
+      "targetPin": "1"
+    },
+    {
+      "source": "r_pullup_sda",
+      "target": "seeed_xiao_esp32s3",
+      "type": "power",
+      "sourcePin": "2",
+      "targetPin": "3V3",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "r_pullup_scl",
+      "type": "data",
+      "sourcePin": "D5",
+      "targetPin": "1"
+    },
+    {
+      "source": "r_pullup_scl",
+      "target": "seeed_xiao_esp32s3",
+      "type": "power",
+      "sourcePin": "2",
+      "targetPin": "3V3",
+      "voltage": "3.3V"
+    },
+    {
+      "source": "seeed_xiao_esp32s3",
+      "target": "cap_decouple_mcu",
+      "type": "power",
+      "sourcePin": "3V3",
+      "voltage": "3.3V"
+    }
+  ],
+  "mechanicalConnections": [
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "lipo_battery",
+      "label": "secured internally"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "tp4056_charger",
+      "label": "mounts via m2_standoffs"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "mt3608_boost",
+      "label": "mounts via m2_standoffs"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "vl53l1x_lidar",
+      "label": "mounts via m2_standoffs into angled slot"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "mpu6050_imu",
+      "label": "mounts via m2_standoffs"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "ultrasonic_bezel_front",
+      "label": "integrated mounting points"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "ultrasonic_bezel_left",
+      "label": "integrated mounting points"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "ultrasonic_bezel_right",
+      "label": "integrated mounting points"
+    },
+    {
+      "source": "ultrasonic_bezel_front",
+      "target": "hc_sr04_front",
+      "label": "holds sensor"
+    },
+    {
+      "source": "ultrasonic_bezel_left",
+      "target": "hc_sr04_left",
+      "label": "holds sensor"
+    },
+    {
+      "source": "ultrasonic_bezel_right",
+      "target": "hc_sr04_right",
+      "label": "holds sensor"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "cane_main_enclosure_lid",
+      "label": "secures with m3_screws_enclosure"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "cane_attachment_clamp",
+      "label": "attaches with m3_screws_enclosure and m3_nuts_enclosure"
+    },
+    {
+      "source": "cane_attachment_clamp",
+      "target": "cane_body",
+      "label": "clamps around cane"
+    },
+    {
+      "source": "haptic_wristband_assembly",
+      "target": "drv2605l_front",
+      "label": "mounts via m2_standoffs"
+    },
+    {
+      "source": "haptic_wristband_assembly",
+      "target": "drv2605l_left",
+      "label": "mounts via m2_standoffs"
+    },
+    {
+      "source": "haptic_wristband_assembly",
+      "target": "drv2605l_right",
+      "label": "mounts via m2_standoffs"
+    },
+    {
+      "source": "haptic_wristband_assembly",
+      "target": "motor_front",
+      "label": "secures motor disc"
+    },
+    {
+      "source": "haptic_wristband_assembly",
+      "target": "motor_left",
+      "label": "secures motor disc"
+    },
+    {
+      "source": "haptic_wristband_assembly",
+      "target": "motor_right",
+      "label": "secures motor disc"
+    },
+    {
+      "source": "haptic_wristband_assembly",
+      "target": "velcro_strap_wristband",
+      "label": "integrated strap loops"
+    },
+    {
+      "source": "cane_main_enclosure_base",
+      "target": "seeed_xiao_esp32s3",
+      "label": "mounts via m2_standoffs"
+    }
+  ],
+  "instructionPreamble": {
+    "tools": [
+      "Soldering iron with fine tip",
+      "Solder",
+      "Wire strippers",
+      "Multimeter",
+      "Small Phillips head screwdriver",
+      "M2 hex key",
+      "M3 hex key",
+      "Tweezers",
+      "3D printer (PETG capable)",
+      "3D printer (TPU capable)"
+    ],
+    "assumptions": [
+      "Basic soldering experience",
+      "Familiarity with 3D printer operation for PETG and TPU filaments",
+      "Basic understanding of electronics wiring (power, ground, data)",
+      "Arduino IDE or ESP-IDF installed for firmware upload"
+    ]
+  },
+  "instructionSteps": [
+    {
+      "id": "fabricate",
+      "subSteps": [
+        {
+          "id": "fabricate_1",
+          "title": "3D print the main enclosure base and lid",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "cane_main_enclosure_lid"
+          ]
+        },
+        {
+          "id": "fabricate_2",
+          "title": "3D print the ultrasonic sensor bezels",
+          "partIds": [
+            "ultrasonic_bezel_front",
+            "ultrasonic_bezel_left",
+            "ultrasonic_bezel_right"
+          ]
+        },
+        {
+          "id": "fabricate_3",
+          "title": "3D print the cane attachment clamp",
+          "partIds": [
+            "cane_attachment_clamp"
+          ]
+        },
+        {
+          "id": "fabricate_4",
+          "title": "3D print the haptic wristband assembly",
+          "partIds": [
+            "haptic_wristband_assembly"
+          ]
+        },
+        {
+          "id": "fabricate_5",
+          "title": "Clean and deburr all 3D printed parts",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "cane_main_enclosure_lid",
+            "ultrasonic_bezel_front",
+            "ultrasonic_bezel_left",
+            "ultrasonic_bezel_right",
+            "cane_attachment_clamp",
+            "haptic_wristband_assembly"
+          ]
+        },
+        {
+          "id": "fabricate_6",
+          "title": "Test fit the ultrasonic sensors into their bezels",
+          "partIds": [
+            "hc_sr04_front",
+            "hc_sr04_left",
+            "hc_sr04_right",
+            "ultrasonic_bezel_front",
+            "ultrasonic_bezel_left",
+            "ultrasonic_bezel_right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wire",
+      "subSteps": [
+        {
+          "id": "wire_1",
+          "title": "Solder voltage divider resistors for ultrasonic sensor ECHO pins",
+          "partIds": [
+            "hc_sr04_front",
+            "r1_vd_front",
+            "r2_vd_front",
+            "hc_sr04_left",
+            "r1_vd_left",
+            "r2_vd_left",
+            "hc_sr04_right",
+            "r1_vd_right",
+            "r2_vd_right",
+            "seeed_xiao_esp32s3"
+          ]
+        },
+        {
+          "id": "wire_2",
+          "title": "Solder I2C pull-up resistors to the SCL and SDA lines",
+          "partIds": [
+            "r_pullup_scl",
+            "r_pullup_sda",
+            "seeed_xiao_esp32s3"
+          ]
+        },
+        {
+          "id": "wire_3",
+          "title": "Solder decoupling capacitors to the MCU, LiDAR, IMU, and Haptic controllers",
+          "partIds": [
+            "cap_decouple_mcu",
+            "cap_decouple_lidar",
+            "cap_decouple_imu",
+            "cap_decouple_haptic1",
+            "cap_decouple_haptic2",
+            "cap_decouple_haptic3",
+            "seeed_xiao_esp32s3",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "drv2605l_front",
+            "drv2605l_left",
+            "drv2605l_right"
+          ]
+        },
+        {
+          "id": "wire_4",
+          "title": "Connect the LiPo battery to the charger module and boost converter",
+          "partIds": [
+            "lipo_battery",
+            "tp4056_charger",
+            "mt3608_boost"
+          ]
+        },
+        {
+          "id": "wire_5",
+          "title": "Wire the 5V power rail from the boost converter to the MCU and ultrasonic sensors",
+          "partIds": [
+            "mt3608_boost",
+            "seeed_xiao_esp32s3",
+            "hc_sr04_front",
+            "hc_sr04_left",
+            "hc_sr04_right"
+          ]
+        },
+        {
+          "id": "wire_6",
+          "title": "Wire the 3.3V power rail from the MCU to the LiDAR, IMU, and haptic controllers",
+          "partIds": [
+            "seeed_xiao_esp32s3",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "drv2605l_front",
+            "drv2605l_left",
+            "drv2605l_right"
+          ]
+        },
+        {
+          "id": "wire_7",
+          "title": "Connect data lines from the MCU to all sensors and haptic controllers",
+          "partIds": [
+            "seeed_xiao_esp32s3",
+            "hc_sr04_front",
+            "hc_sr04_left",
+            "hc_sr04_right",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "drv2605l_front",
+            "drv2605l_left",
+            "drv2605l_right"
+          ]
+        },
+        {
+          "id": "wire_8",
+          "title": "Connect vibrating motors to their respective haptic controllers",
+          "partIds": [
+            "drv2605l_front",
+            "motor_front",
+            "drv2605l_left",
+            "motor_left",
+            "drv2605l_right",
+            "motor_right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bringup",
+      "subSteps": [
+        {
+          "id": "bringup_1",
+          "title": "Verify power and ground connections with a multimeter",
+          "partIds": [
+            "seeed_xiao_esp32s3",
+            "mt3608_boost",
+            "tp4056_charger",
+            "lipo_battery",
+            "hc_sr04_front",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "drv2605l_front"
+          ]
+        },
+        {
+          "id": "bringup_2",
+          "title": "Upload basic firmware to the ESP32-S3 to test device recognition for I2C sensors",
+          "partIds": [
+            "seeed_xiao_esp32s3",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "drv2605l_front",
+            "drv2605l_left",
+            "drv2605l_right"
+          ]
+        },
+        {
+          "id": "bringup_3",
+          "title": "Test individual ultrasonic sensors by firing and reading ECHO pins",
+          "partIds": [
+            "seeed_xiao_esp32s3",
+            "hc_sr04_front",
+            "hc_sr04_left",
+            "hc_sr04_right"
+          ]
+        },
+        {
+          "id": "bringup_4",
+          "title": "Verify haptic motor control and direction for each motor",
+          "partIds": [
+            "seeed_xiao_esp32s3",
+            "drv2605l_front",
+            "motor_front",
+            "drv2605l_left",
+            "motor_left",
+            "drv2605l_right",
+            "motor_right"
+          ]
+        },
+        {
+          "id": "bringup_5",
+          "title": "Calibrate the IMU for cane angle measurement",
+          "partIds": [
+            "mpu6050_imu"
+          ]
+        },
+        {
+          "id": "bringup_6",
+          "title": "Integrate and test all sensor data acquisition and haptic feedback logic",
+          "partIds": [
+            "seeed_xiao_esp32s3",
+            "hc_sr04_front",
+            "hc_sr04_left",
+            "hc_sr04_right",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "drv2605l_front",
+            "drv2605l_left",
+            "drv2605l_right",
+            "motor_front",
+            "motor_left",
+            "motor_right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assemble",
+      "subSteps": [
+        {
+          "id": "assemble_1",
+          "title": "Mount the MCU, LiPo charger, and boost converter into the main enclosure base using M2 standoffs",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "seeed_xiao_esp32s3",
+            "tp4056_charger",
+            "mt3608_boost",
+            "m2_standoffs_pcb",
+            "m2_screws_pcb"
+          ]
+        },
+        {
+          "id": "assemble_2",
+          "title": "Mount the LiDAR and IMU sensors into their designated slots in the main enclosure base using M2 standoffs",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "m2_standoffs_pcb",
+            "m2_screws_pcb"
+          ]
+        },
+        {
+          "id": "assemble_3",
+          "title": "Secure the LiPo battery internally within the main enclosure base",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "lipo_battery"
+          ]
+        },
+        {
+          "id": "assemble_4",
+          "title": "Insert the ultrasonic sensors into their bezels and attach bezels to the main enclosure base",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "hc_sr04_front",
+            "ultrasonic_bezel_front",
+            "hc_sr04_left",
+            "ultrasonic_bezel_left",
+            "hc_sr04_right",
+            "ultrasonic_bezel_right"
+          ]
+        },
+        {
+          "id": "assemble_5",
+          "title": "Route all electrical wires neatly and apply strain relief where necessary",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "seeed_xiao_esp32s3",
+            "hc_sr04_front",
+            "hc_sr04_left",
+            "hc_sr04_right",
+            "vl53l1x_lidar",
+            "mpu6050_imu",
+            "drv2605l_front",
+            "drv2605l_left",
+            "drv2605l_right",
+            "motor_front",
+            "motor_left",
+            "motor_right"
+          ]
+        },
+        {
+          "id": "assemble_6",
+          "title": "Mount the haptic controllers and motors into the haptic wristband assembly",
+          "partIds": [
+            "haptic_wristband_assembly",
+            "drv2605l_front",
+            "drv2605l_left",
+            "drv2605l_right",
+            "motor_front",
+            "motor_left",
+            "motor_right",
+            "m2_standoffs_pcb",
+            "m2_screws_pcb"
+          ]
+        },
+        {
+          "id": "assemble_7",
+          "title": "Attach the velcro strap to the haptic wristband assembly",
+          "partIds": [
+            "haptic_wristband_assembly",
+            "velcro_strap_wristband"
+          ]
+        },
+        {
+          "id": "assemble_8",
+          "title": "Close the main enclosure with the lid and secure with M3 screws, then attach the cane mounting clamp",
+          "partIds": [
+            "cane_main_enclosure_base",
+            "cane_main_enclosure_lid",
+            "m3_screws_enclosure",
+            "cane_attachment_clamp",
+            "m3_nuts_enclosure"
+          ]
+        }
+      ]
+    }
+  ],
+  "projectDescription": "The SafeStep Smart Cane uses an ESP32-S3 to detect obstacles with ultrasonic sensors and upward-facing LiDAR, and measures cane angle via an IMU. Directional haptic feedback is provided through vibrating motors, all powered by a LiPo battery with 5V and 3.3V rails.",
+  "originalPrompt": "Create a hardware schematic for SafeStep, a smart cane obstacle detection \nattachment. Central microcontroller is ESP32-S3.\n\nSENSING — HC-SR04 Ultrasonic Sensors (x3, multiplexed firing):\n\n  Sensor 1 — FRONT:\n    VCC → 5V | GND → GND\n    TRIG → GPIO 12\n    ECHO → GPIO 14 via voltage divider (1kΩ + 2kΩ to GND, 5V→3.3V)\n\n  Sensor 2 — LEFT:\n    VCC → 5V | GND → GND\n    TRIG → GPIO 25\n    ECHO → GPIO 26 via voltage divider (1kΩ + 2kΩ to GND, 5V→3.3V)\n\n  Sensor 3 — RIGHT:\n    VCC → 5V | GND → GND\n    TRIG → GPIO 27\n    ECHO → GPIO 32 via voltage divider (1kΩ + 2kΩ to GND, 5V→3.3V)\n\n  Note: Trigger sensors sequentially in firmware (30ms apart) to \n  prevent ultrasonic crosstalk.\n\nSENSING — VL53L1X LiDAR (upward-facing, overhang detection):\n  VIN → 3.3V | GND → GND\n  SDA → GPIO 21 (4.7kΩ pull-up to 3.3V)\n  SCL → GPIO 22 (4.7kΩ pull-up to 3.3V)\n\nSENSING — MPU-6050 IMU (cane angle context):\n  VCC → 3.3V | GND → GND\n  SDA → GPIO 21 (shared I2C bus with VL53L1X)\n  SCL → GPIO 22 (shared I2C bus with VL53L1X)\n  AD0 → GND (I2C address 0x68)\n\nOUTPUT — Adafruit DRV2605L Haptic Controller (x3) + Vibrating Mini \nMotor Disc (x1 each):\n\n  All 3 DRV2605L boards share the same I2C bus (address 0x5A).\n  Use EN pin control to activate one at a time:\n\n  DRV2605L #1 — FRONT motor:\n    VIN → 3.3V | GND → GND\n    SDA → GPIO 21 | SCL → GPIO 22\n    EN → GPIO 33 (ESP32 controls enable)\n    OUT+ / OUT- → Vibrating Mini Motor Disc #1\n\n  DRV2605L #2 — LEFT motor:\n    VIN → 3.3V | GND → GND\n    SDA → GPIO 21 | SCL → GPIO 22\n    EN → GPIO 34\n    OUT+ / OUT- → Vibrating Mini Motor Disc #2\n\n  DRV2605L #3 — RIGHT motor:\n    VIN → 3.3V | GND → GND\n    SDA → GPIO 21 | SCL → GPIO 22\n    EN → GPIO 35\n    OUT+ / OUT- → Vibrating Mini Motor Disc #3\n\n  Directional mapping:\n    Front sensor → DRV2605L #1 (front of palm)\n    Left sensor  → DRV2605L #2 (left side)\n    Right sensor → DRV2605L #3 (right side)\n    Overhang (LiDAR) → all 3 fire simultaneously\n\nPOWER:\n  LiPo 3.7V → TP4056 module (USB-C charging input)\n  TP4056 BAT out → MT3608 boost converter → 5V rail (HC-SR04 sensors)\n  3.3V rail from ESP32-S3 onboard LDO regulator\n  100nF decoupling capacitors on 3.3V rail near each IC\n\nShow full schematic with:\n- Labeled nets and voltage domains (3.3V / 5V clearly separated)\n- All pin numbers and component values\n- Physical placement diagram: 3 ultrasonic sensors in front-left-right \n  arc on cane body, LiDAR angled upward 45°, 3 motor discs on a \n  wristband/handle grip mapped to directions",
+  "plan": "- Central control: ESP32-S3 microcontroller with integrated 3.3V LDO regulator.\n- Sensing: Three HC-SR04 ultrasonic sensors (front, left, right), one VL53L1X LiDAR module, and one MPU-6050 IMU module.\n- Actuation: Three Adafruit DRV2605L haptic controllers, each driving a Vibrating Mini Motor Disc.\n- Power: TP4056 LiPo charging module, MT3608 boost converter for 5V rail, 3.7V LiPo battery.\n- Interconnections: Voltage dividers for HC-SR04 ECHO pins, pull-up resistors for I2C bus, 100nF decoupling capacitors.\n- Mechanical: Custom cane attachment enclosure for sensors/MCU, wristband/handle grip for haptic motors.",
+  "notes": [
+    "cane obstacle detection",
+    "ESP32-S3 microcontroller",
+    "multiplexed ultrasonic firing",
+    "upward-facing LiDAR",
+    "IMU for cane angle",
+    "directional haptic feedback",
+    "5V and 3.3V rails",
+    "LiPo power supply"
+  ]
+}

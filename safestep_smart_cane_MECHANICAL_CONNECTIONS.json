@@ -1,0 +1,112 @@
+[
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "lipo_battery",
+    "label": "secured internally"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "tp4056_charger",
+    "label": "mounts via m2_standoffs"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "mt3608_boost",
+    "label": "mounts via m2_standoffs"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "vl53l1x_lidar",
+    "label": "mounts via m2_standoffs into angled slot"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "mpu6050_imu",
+    "label": "mounts via m2_standoffs"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "ultrasonic_bezel_front",
+    "label": "integrated mounting points"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "ultrasonic_bezel_left",
+    "label": "integrated mounting points"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "ultrasonic_bezel_right",
+    "label": "integrated mounting points"
+  },
+  {
+    "source": "ultrasonic_bezel_front",
+    "target": "hc_sr04_front",
+    "label": "holds sensor"
+  },
+  {
+    "source": "ultrasonic_bezel_left",
+    "target": "hc_sr04_left",
+    "label": "holds sensor"
+  },
+  {
+    "source": "ultrasonic_bezel_right",
+    "target": "hc_sr04_right",
+    "label": "holds sensor"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "cane_main_enclosure_lid",
+    "label": "secures with m3_screws_enclosure"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "cane_attachment_clamp",
+    "label": "attaches with m3_screws_enclosure and m3_nuts_enclosure"
+  },
+  {
+    "source": "cane_attachment_clamp",
+    "target": "cane_body",
+    "label": "clamps around cane"
+  },
+  {
+    "source": "haptic_wristband_assembly",
+    "target": "drv2605l_front",
+    "label": "mounts via m2_standoffs"
+  },
+  {
+    "source": "haptic_wristband_assembly",
+    "target": "drv2605l_left",
+    "label": "mounts via m2_standoffs"
+  },
+  {
+    "source": "haptic_wristband_assembly",
+    "target": "drv2605l_right",
+    "label": "mounts via m2_standoffs"
+  },
+  {
+    "source": "haptic_wristband_assembly",
+    "target": "motor_front",
+    "label": "secures motor disc"
+  },
+  {
+    "source": "haptic_wristband_assembly",
+    "target": "motor_left",
+    "label": "secures motor disc"
+  },
+  {
+    "source": "haptic_wristband_assembly",
+    "target": "motor_right",
+    "label": "secures motor disc"
+  },
+  {
+    "source": "haptic_wristband_assembly",
+    "target": "velcro_strap_wristband",
+    "label": "integrated strap loops"
+  },
+  {
+    "source": "cane_main_enclosure_base",
+    "target": "seeed_xiao_esp32s3",
+    "label": "mounts via m2_standoffs"
+  }
+]
